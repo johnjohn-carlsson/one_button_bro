@@ -1,3 +1,7 @@
 from settings import gameSettings
+from core.game_engine import gameEngine
 
-settings = gameSettings()
+DEBUG = True
+
+settings = gameSettings(DEBUG)
+engine = gameEngine(settings)
