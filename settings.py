@@ -1,4 +1,4 @@
-SCREEN_SIZE = [600,600]
+SCREEN_SIZE = [1000,600]
 WINDOW_TITLE = "One Button Hero"
 
 class gameSettings:
